@@ -13,16 +13,7 @@ Returns meta-data about instance. Example:
   ],
   "contracted": [
     "car"
-  ],
-  "restrictions": [
-    "motorvehicle",
-    "car"
-  ],
-  "shortcuts": {
-     "velo": {
-        
-     }
-  }
+  ]
 }
 ```
 
